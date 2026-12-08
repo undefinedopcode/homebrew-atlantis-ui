@@ -1,8 +1,8 @@
 class AtlantisUi < Formula
   desc "Lua UIs in terminal panes, drawn with the Kitty graphics protocol"
   homepage "https://github.com/undefinedopcode/atlantis-ui"
-  url "https://github.com/undefinedopcode/atlantis-ui/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "cb174965ce94cb5abe0dbb680fb4a6c0e96a35551f9392ce6de41ec9dff7919e"
+  url "https://github.com/undefinedopcode/atlantis-ui/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "eb6cd3d4c661104f0f2927f17b761ad8d9450887317c56d676c59a335200d4ea"
   license "MIT"
 
   head "https://github.com/undefinedopcode/atlantis-ui.git", branch: "main"
